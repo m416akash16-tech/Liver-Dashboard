@@ -59,21 +59,6 @@ Liver disease cases show higher bilirubin levels
 Significant variation exists between patient groups
 Strong relationships observed between SGPT and SGOT levels
 Gender-based differences can be analyzed dynamically
-How to Run the Project
-
-Step 1: Clone Repository bash git clone https://github.com/your-username/liver-dashboard.git cd liver-dashboard
-
-Step 2: Open in RStudio
-
-Open app.R
-Step 3: Install Required Packages
-
-install.packages(c("shiny","tidyverse","plotly","DT","lubridate","shinythemes"))
-Step 4: Run the App
-shiny::runApp()
-Project Structure
-
-liver-dashboard/ │ ├── app.R # Main Shiny application ├── Liver Data.csv # Dataset └── README.md # Project documentation
 
 Future Enhancements
 
